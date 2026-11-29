@@ -1,5 +1,5 @@
 # CodeAlpha 
-## Task3: Amazon Customer Review Sentiment Analysis
+## Task 3: Amazon Customer Review Sentiment Analysis
 
 **Notebook by:** Ranjana Singh
 
@@ -13,14 +13,6 @@ This project analyses Amazon customer reviews using Natural Language Processing 
 - **File:** `cleaned_amazon_reviews.csv`
 - **Data:** Customer reviews, ratings, and sentiment-related information.
 - **License:** MIT (reported by the dataset mirror; verify on the original Kaggle page).
-
-### Tools and Technologies
-- Python, Pandas, NumPy
-- Matplotlib and Seaborn
-- NLTK (VADER)
-- Scikit-learn
-- TF-IDF and Logistic Regression
-- WordCloud
 
 ### Work Performed
 1. Loaded and explored the dataset.
@@ -62,6 +54,11 @@ This project analyses Amazon customer reviews using Natural Language Processing 
 - Sentiment labels based on star ratings may not always represent the actual meaning of review text.
 - Emotion detection uses a custom dictionary-based method. It counts emotion-related words but does not understand context, negation, or sarcasm. NRCLex was not used.
 - Product-wise comparison was not performed because a usable product identifier was unavailable.
-
-### Conclusion
-This project provided practical experience in NLP, sentiment analysis, text preprocessing, data visualization, and machine learning. The analysis demonstrates how customer reviews can help businesses understand customer opinions, identify concerns, and improve customer satisfaction.
+  
+### Tools and Technologies
+- Python, Pandas, NumPy
+- Matplotlib and Seaborn
+- NLTK (VADER)
+- Scikit-learn
+- TF-IDF and Logistic Regression
+- WordCloud
